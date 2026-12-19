@@ -1,6 +1,6 @@
 # TetherIt
 
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-Buy%20me%20a%20coffee-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/ipotato) [![More projects](https://img.shields.io/badge/More%20projects-icedpotat.github.io-24292f?logo=github&logoColor=white)](https://icedpotat.github.io/)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Buy%20me%20a%20coffee-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/wintercarrot) [![More projects](https://img.shields.io/badge/More%20projects-wintercarrot.github.io-24292f?logo=github&logoColor=white)](https://wintercarrot.github.io/)
 
 Android USB tethering (RNDIS) on macOS without a kernel extension.
 
@@ -17,7 +17,7 @@ If you unplug the phone, TetherIt waits for it and reconnects when you plug it b
 
 ## Download
 
-Prebuilt universal binaries (Apple Silicon + Intel) are on the [Releases](https://github.com/icedpotat/TetherIt/releases) page. To publish one, push a tag:
+Prebuilt universal binaries (Apple Silicon + Intel) are on the [Releases](https://github.com/wintercarrot/TetherIt/releases) page. To publish one, push a tag:
 
 ```sh
 git tag v1.0.0
